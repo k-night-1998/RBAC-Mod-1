@@ -1,0 +1,1 @@
+This demo shows confidentiality. Confidentiality ensures information is only acessible to those who are authorized access to it. My program uses role-based control to block access to certain areas. Only those with the admin role can access the admin panel, and those with the user access can access the user panel. Attempts to login to areas without authorization are denied. 
